@@ -19,7 +19,7 @@ python -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
-
+```
 ### How to run
 1. Generate your personalized handbook:
    `python data/generate.py --me your.email@example.com`
