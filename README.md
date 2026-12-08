@@ -1,5 +1,25 @@
 # AZ4C Campus Assignment, Level 4: HR policy assistant
 
+
+### 1. Prerequisites
+* **Python 3.10+**
+* An OpenAI-compatible LLM endpoint (defaults to local **Ollama** running `llama3.2`, or any hosted endpoint configured via environment variables).
+
+### 2. Setup & Installation
+Clone the repository, create a virtual environment, and install the dependencies:
+
+```bash
+git clone [https://github.com/](https://github.com/)<your-username>/<your-repo>.git
+cd <your-repo>
+
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# macOS / Linux:
+source .venv/bin/activate
+
+pip install -r requirements.txt
+
 ### How to run
 1. Generate your personalized handbook:
    `python data/generate.py --me your.email@example.com`
